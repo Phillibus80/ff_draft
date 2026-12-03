@@ -29,7 +29,7 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 Currently, there are only two users that can log in:
-Phillibus, and LittleJohn. If you look into the data folder, you can see the login and password information.
+Team Manager 1, and Team Manager 2. If you look into the data folder, you can see the login and password information.
 
 ## Deployment
 
