@@ -2,7 +2,7 @@
   {
     "NAME": "Phil",
     "USERNAME": "Phillibus",
-    "EMAIL": "p@hil.com",
+    "EMAIL": "example1@example.com",
     "PASSWORD": "doIt",
     "TEAM_NAME": "Crom Laughing",
     "TEAM_MOTO": "Crush your enemies; see them driven before you; hear the lamentations of the women.",
@@ -13,7 +13,7 @@
   {
     "NAME": "John",
     "USERNAME": "LittleJohn",
-    "EMAIL": "john@little.com",
+    "EMAIL": "example2@example.com",
     "PASSWORD": "didIt",
     "TEAM_NAME": "The Hail Mary Men",
     "TEAM_MOTO": "Something lame.",
