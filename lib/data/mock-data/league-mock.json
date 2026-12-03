@@ -2,19 +2,19 @@
   {
     "NAME": "Da League",
     "MEMBERS": {
-      "Phillibus": true,
-      "LittleJohn": true
+      "Team Manager 1": true,
+      "Team Manager 2": true
     },
     "DRAFT": {
       "START": "00000",
       "IS_RUNNING": false,
       "TIME_PER_SELECTION": "120000",
       "TIMESTAMP_OF_LAST_SELECTION": "00000",
-      "COMMISSIONER": "Phillibus",
+      "COMMISSIONER": "Team Manager 1",
       "CURRENT_DRAFT_POSITION": 1,
       "DRAFT_ORDER": {
-        "0": "phillibus",
-        "1": "littlejohn"
+        "0": "Team Manager 1",
+        "1": "Team Manager 2"
       },
       "DRAFT_SELECTIONS": {
       }

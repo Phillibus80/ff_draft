@@ -1,7 +1,7 @@
 [
   {
-    "NAME": "Phil",
-    "USERNAME": "Phillibus",
+    "NAME": "Manager 1",
+    "USERNAME": "Team Manager 1",
     "EMAIL": "example1@example.com",
     "PASSWORD": "doIt",
     "TEAM_NAME": "Crom Laughing",
@@ -11,8 +11,8 @@
     }
   },
   {
-    "NAME": "John",
-    "USERNAME": "LittleJohn",
+    "NAME": "Manager 2",
+    "USERNAME": "Team Manager 2",
     "EMAIL": "example2@example.com",
     "PASSWORD": "didIt",
     "TEAM_NAME": "The Hail Mary Men",
